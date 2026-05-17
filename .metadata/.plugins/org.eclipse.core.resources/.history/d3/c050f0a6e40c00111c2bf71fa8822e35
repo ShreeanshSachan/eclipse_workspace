@@ -1,0 +1,18 @@
+
+public interface FitnessMonitor {
+
+	//Fill the code here
+	public abstract String calculateFitnessLevel();
+	
+	public static double calculateCaloriesBurnt(double weight , double distanceCovered , boolean runningStatus) {
+		
+		if(runningStatus == true) {
+			double calburn = 0.75*weight*distanceCovered;
+			return calburn;
+		}
+		else {
+			double calburn = 0.53*weight*distanceCovered;
+		}
+		return -1;
+	}
+}

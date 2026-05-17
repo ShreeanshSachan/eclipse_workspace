@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Encapsulate field &apos;ClassHouseFormation.studSet&apos; in &apos;ClassHouseFormation&apos;&#x0D;&#x0A;- Original project: &apos;SchoolTeam&apos;&#x0D;&#x0A;- Original element: &apos;ClassHouseFormation.studSet&apos;&#x0D;&#x0A;- Getter method name: &apos;getStudSet&apos;&#x0D;&#x0A;- Setter method name: &apos;setStudSet&apos;&#x0D;&#x0A;- Field visibility: &apos;public&apos;&#x0D;&#x0A;- Use getter and setter methods in declaring type" comments="false" declaring="true" description="Encapsulate field &apos;studSet, ...&apos;" flags="589830" getter="getStudSet" id="org.eclipse.jdt.ui.self.encapsulate" input="/src&lt;{ClassHouseFormation.java[ClassHouseFormation^studSet" insertion="-1" setter="setStudSet" stamp="1774162068645" version="1.0" visibility="1"/>
+</session>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;FlightManagement/db4&apos; to &apos;db&apos;" description="Rename resource &apos;db4&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="db4" name="db" stamp="1772172845911" updateReferences="true"/>
+</session>

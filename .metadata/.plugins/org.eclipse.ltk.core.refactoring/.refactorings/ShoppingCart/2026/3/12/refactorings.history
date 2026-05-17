@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Encapsulate field &apos;Products.productList&apos; in &apos;Products&apos;&#x0D;&#x0A;- Original project: &apos;ShoppingCart&apos;&#x0D;&#x0A;- Original element: &apos;Products.productList&apos;&#x0D;&#x0A;- Getter method name: &apos;getProductList&apos;&#x0D;&#x0A;- Setter method name: &apos;setProductList&apos;&#x0D;&#x0A;- Field visibility: &apos;public&apos;&#x0D;&#x0A;- Use getter and setter methods in declaring type" comments="false" declaring="true" description="Encapsulate field &apos;productList, ...&apos;" flags="589830" getter="getProductList" id="org.eclipse.jdt.ui.self.encapsulate" input="/src&lt;{Products.java[Products^productList" insertion="1" setter="setProductList" stamp="1774119573887" version="1.0" visibility="1"/>
+</session>

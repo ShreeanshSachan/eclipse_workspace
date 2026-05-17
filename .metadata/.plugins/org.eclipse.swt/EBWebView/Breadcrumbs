@@ -1,0 +1,47 @@
+0:02:19 Tab1 StartNav15 #typed
+0:02:19 Tab2 FinishNav13
+0:02:19 Tab1 FinishNav15
+0:02:19 Tab2 PageLoad
+0:02:19 Tab1 PageLoad
+0:02:37 Tab1 StartNav16 #typed
+0:02:38 Tab1 FinishNav16 ERR_ABORTED
+0:02:38 Tab1 StartNav17 #typed
+0:02:38 Tab1 FinishNav17
+0:02:38 Tab1 PageLoad
+0:02:43 Tab1 StartNav18 #typed
+0:02:44 Tab1 FinishNav18 ERR_ABORTED
+0:02:44 Tab1 StartNav19 #typed
+0:02:44 Tab1 FinishNav19
+0:02:44 Tab1 PageLoad
+0:02:47 Tab2 StartNav20 #typed
+0:02:47 Tab1 StartNav21 #typed
+0:02:47 Tab1 FinishNav21 ERR_ABORTED
+0:02:47 Tab1 StartNav22 #typed
+0:02:47 Tab2 FinishNav20
+0:02:47 Tab2 PageLoad
+0:02:47 Tab1 FinishNav22
+0:02:47 Tab1 PageLoad
+0:02:59 Tab1 StartNav23 #typed
+0:03:00 Tab1 FinishNav23 ERR_ABORTED
+0:03:00 Tab1 StartNav24 #typed
+0:03:00 Tab1 FinishNav24
+0:03:00 Tab1 PageLoad
+0:03:08 Tab1 StartNav25 #typed
+0:03:08 Tab1 FinishNav25 ERR_ABORTED
+0:03:08 Tab1 StartNav26 #typed
+0:03:08 Tab1 FinishNav26
+0:03:08 Tab1 PageLoad
+0:03:10 Tab1 StartNav27 #typed
+0:03:10 Tab1 FinishNav27 ERR_ABORTED
+0:03:10 Tab1 StartNav28 #typed
+0:03:10 Tab1 FinishNav28
+0:03:10 Tab1 PageLoad
+0:03:12 Tab2 StartNav29 #typed
+0:03:12 Tab1 StartNav30 #typed
+0:03:12 Tab1 FinishNav30 ERR_ABORTED
+0:03:12 Tab1 StartNav31 #typed
+0:03:12 Tab1 FinishNav31
+0:03:12 Tab2 FinishNav29
+0:03:12 Tab1 PageLoad
+0:03:12 Tab2 PageLoad
+0:03:25 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp

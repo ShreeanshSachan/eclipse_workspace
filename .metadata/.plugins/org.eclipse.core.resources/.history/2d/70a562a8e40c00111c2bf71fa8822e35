@@ -1,0 +1,38 @@
+
+import java.util.Scanner;
+
+public class UserInterface {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        //Fill the code here
+        
+        System.out.println("Enter user name:");
+        String name = sc.nextLine();
+        
+        System.out.println("Enter the weight in kg:");
+        double weight = sc.nextDouble();
+        
+        System.out.println("Enter number of steps taken:");
+        int steps = sc.nextInt();
+        
+        System.out.println("Enter distance covered in km:");
+        double dist = sc.nextDouble();
+        
+        System.out.println("Is the user running?(true/false):");
+        boolean runn = sc.nextBoolean();
+        
+        UserFitnessData obj = new UserFitnessData(name,weight,steps,dist,runn);
+        
+        System.out.println("User Name:"+obj.getUserName());
+        System.out.printf("Weight: %.1f kg\n",obj.getWeight());
+        System.out.println("Steps Taken: "+obj.getStepsTaken());
+        System.out.println("Running: "+obj.getRunningStatus());
+        System.out.println("Fitness Level: "+obj.calculateFitnessLevel());
+        System.out.printf("Calories Burnt: %.2f",FitnessMonitor.calculateCaloriesBurnt(weight, dist, runn));
+        
+        sc.close();
+    }
+}

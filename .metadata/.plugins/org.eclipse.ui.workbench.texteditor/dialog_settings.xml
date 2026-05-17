@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="java.lang.Class">
+		<item key="replaceBarOpen" value="false"/>
+		<item key="selection" value="Box"/>
+		<list key="findhistory">
+			<item value="tomcat-embed-jasper"/>
+			<item value="Box"/>
+		</list>
+	</section>
+</section>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Encapsulate field &apos;NumAvg.numSet&apos; in &apos;NumAvg&apos;&#x0D;&#x0A;- Original project: &apos;QuickCompute&apos;&#x0D;&#x0A;- Original element: &apos;NumAvg.numSet&apos;&#x0D;&#x0A;- Getter method name: &apos;getNumSet&apos;&#x0D;&#x0A;- Setter method name: &apos;setNumSet&apos;&#x0D;&#x0A;- Field visibility: &apos;public&apos;&#x0D;&#x0A;- Use getter and setter methods in declaring type" comments="false" declaring="true" description="Encapsulate field &apos;numSet, ...&apos;" flags="589830" getter="getNumSet" id="org.eclipse.jdt.ui.self.encapsulate" input="/src&lt;{NumAvg.java[NumAvg^numSet" insertion="1" setter="setNumSet" stamp="1771608726899" version="1.0" visibility="1"/>
+</session>
